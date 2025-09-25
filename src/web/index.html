@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculadora de Frequência - Bolsa Presença</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>Calculadora de Frequência</h1>
+        <p>Sistema de Controle de Faltas para Benefício Escolar</p>
+
+        <form id="calculadora-form">
+            <label for="nome">Nome do Aluno:</label>
+            <input type="text" id="nome" required>
+
+            <label for="diasLetivos">Número de Dias Letivos:</label>
+            <input type="number" id="diasLetivos" required>
+            
+            <label for="tipoTurma">Série/Turma:</label>
+            <select id="tipoTurma" required>
+                <option value="" disabled selected>Selecione a turma</option>
+                <option value="eja">EJA (4 aulas/dia)</option>
+                <option value="regular">6º ao 9º ano (5 aulas/dia)</option>
+            </select>
+
+            <label for="totalFaltas">Total de Faltas:</label>
+            <input type="number" id="totalFaltas" required>
+            
+            <label for="faltasJustificadas">Faltas Justificadas:</label>
+            <input type="number" id="faltasJustificadas" required>
+
+            <div class="botoes">
+                <button type="button" id="calcular">Calcular</button>
+                <button type="reset" id="limpar">Limpar</button>
+            </div>
+        </form>
+        
+        <div id="resultado">
+            <div id="status-line"></div>
+            <div id="frequencia-line"></div>
+        </div>
+        
+        <section id="historico">
+            <h2>Histórico de Verificações</h2>
+            <ul id="lista-historico"></ul>
+        </section>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

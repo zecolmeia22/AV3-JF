@@ -1,0 +1,17 @@
+{
+  "name": "sistema_bolsa_presenca",
+  "version": "1.0.0",
+  "description": "Sistema para contagem do Bolsa Presença",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "author": "Felipe",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^5.1.0",
+    "mongoose": "^8.18.1",
+    "bcryptjs": "^2.4.3" 
+  }
+}
+
